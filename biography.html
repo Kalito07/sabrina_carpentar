@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Биография | Sabrina Carpenter</title>
+
+    <style>
+      :root {
+        --pink: #ff6fae;
+        --dark: #111;
+        --light: #fafafa;
+        --gray: #666;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        background-color: var(--light);
+        color: var(--dark);
+        line-height: 1.7;
+      }
+
+      /* HEADER */
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 24px 50px;
+      }
+
+      .logo {
+        font-size: 22px;
+        letter-spacing: 2px;
+        font-weight: 600;
+        text-transform: uppercase;
+      }
+
+      .menu {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+        margin: 0;
+        padding: 0;
+      }
+
+      .menu a {
+        text-decoration: none;
+        color: var(--dark);
+        font-size: 14px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        transition: color 0.3s;
+      }
+
+      .menu a:hover {
+        color: var(--pink);
+      }
+
+      /* BIOGRAPHY */
+      #biography {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 80px 40px 40px;
+      }
+
+      .page-title {
+        text-align: center;
+        font-size: 48px;
+        font-weight: 400;
+        letter-spacing: 2px;
+        margin-bottom: 90px;
+      }
+
+      .bio-item {
+        display: flex;
+        align-items: center;
+        gap: 60px;
+        margin-bottom: 120px;
+      }
+
+      .bio-item:nth-child(even) {
+        flex-direction: row-reverse;
+      }
+
+      .bio-item img {
+        width: 260px;
+        border-radius: 20px;
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.12);
+      }
+
+      .bio-text h2,
+      .bio-text h3 {
+        margin-top: 0;
+        font-size: 28px;
+        font-weight: 500;
+        letter-spacing: 1px;
+      }
+
+      .bio-text p {
+        font-size: 16px;
+        color: var(--gray);
+        margin-bottom: 16px;
+      }
+
+      .bio-text ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .bio-text li {
+        font-size: 16px;
+        color: var(--gray);
+        padding: 6px 0;
+        border-bottom: 1px solid #e5e5e5;
+      }
+
+      /* FOOTER */
+      footer {
+        margin-top: 120px;
+        padding: 30px;
+        text-align: center;
+        font-size: 14px;
+        color: var(--gray);
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 900px) {
+        .bio-item,
+        .bio-item:nth-child(even) {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .bio-item img {
+          width: 100%;
+          max-width: 320px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">Sabrina Carpenter</div>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Начало</a></li>
+          <li><a href="biography.html">Биография</a></li>
+          <li><a href="gallery.html">Галерия</a></li>
+          <li><a href="multimedia.html">Мултимедия</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="biography">
+      <h1 class="page-title">Biography</h1>
+
+      <div class="bio-item">
+        <img src="sabrina-carpenter-kid.jpg" alt="Sabrina Carpenter" />
+        <div class="bio-text">
+          <h2>Сабрина Ан Лин Карпентър</h2>
+          <p>
+            Сабрина Карпентър е американска актриса, певица и авторка на песни.
+            Родена е на 11 май 1999 г. в Лихай Вали, Пенсилвания, САЩ. Кариерата
+            ѝ започва още в ранна възраст.
+          </p>
+        </div>
+      </div>
+
+      <div class="bio-item">
+        <img src="sabrina-carpenter-film.jpg" alt="Disney сериал" />
+        <div class="bio-text">
+          <h3>Кариерно начало</h3>
+          <p>
+            Сабрина става широко популярна с ролята си на Мая Харт в сериала
+            „Райли в големия свят“ на Disney Channel, излъчван между 2013 и 2015
+            г.
+          </p>
+        </div>
+      </div>
+
+      <div class="bio-item">
+        <img src="sabrina-carpenter-song.jpg" alt="Музикална кариера" />
+        <div class="bio-text">
+          <h3>Музикална кариера</h3>
+          <p>
+            През 2015 г. издава дебютния си албум „Eyes Wide Open“. Следват
+            „EVOLution“, „Singular“ и „Emails I Can't Send“.
+          </p>
+          <p>
+            През 2024 г. излиза „Short n’ Sweet“, а през 2025 г. – неговото
+            разширено издание.
+          </p>
+        </div>
+      </div>
+
+      <div class="bio-item">
+        <img src="Sabrina-Carpenter-Mans-Best-Friend-2025.webp" alt="Албуми" />
+        <div class="bio-text">
+          <h3>Дискография</h3>
+          <ul>
+            <li>Eyes Wide Open (2015)</li>
+            <li>EVOLution (2016)</li>
+            <li>Singular: Act I (2018)</li>
+            <li>Singular: Act II (2019)</li>
+            <li>Emails I Can't Send (2022)</li>
+            <li>Short 'n Sweet (2024)</li>
+            <li>Man’s Best Friend (2025)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Изработил: Твоето име, клас, номер в клас</p>
+    </footer>
+  </body>
+</html>

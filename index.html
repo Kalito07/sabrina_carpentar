@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Sabrina Carpenter</title>
+
+    <style>
+      header {
+        position: absolute;
+        top: 0;
+        width: 100%;
+        z-index: 10;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 30px 50px;
+        box-sizing: border-box;
+      }
+
+      .logo {
+        font-size: 20px;
+        letter-spacing: 2px;
+        font-weight: 600;
+        text-transform: uppercase;
+        color: white;
+      }
+
+      .menu {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+        margin: 0;
+        padding: 0;
+      }
+
+      .menu a {
+        text-decoration: none;
+        color: white;
+        font-size: 14px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        transition: color 0.3s;
+      }
+
+      .menu a:hover {
+        color: var(--pink);
+      }
+
+      /* HERO */
+      .hero {
+        position: relative;
+        height: 100vh;
+        overflow: hidden;
+      }
+
+      .hero img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.35);
+      }
+
+      .hero-text {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        z-index: 2;
+        color: white;
+      }
+
+      .hero-text h1 {
+        font-size: 72px;
+        font-weight: 400;
+        letter-spacing: 4px;
+        margin: 0;
+      }
+
+      .hero-text p {
+        margin-top: 20px;
+        font-size: 18px;
+        letter-spacing: 1px;
+        color: #f0f0f0;
+      }
+
+      /* HOME CONTENT */
+      #home {
+        max-width: 900px;
+        margin: 120px auto;
+        padding: 0 30px;
+        text-align: center;
+      }
+
+      #home p {
+        font-size: 18px;
+        color: var(--gray);
+        line-height: 1.8;
+        margin-bottom: 30px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">Sabrina Carpenter</div>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Начало</a></li>
+          <li><a href="biography.html">Биография</a></li>
+          <li><a href="gallery.html">Галерия</a></li>
+          <li><a href="multimedia.html">Мултимедия</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <img src="sabrina-carpenter-home.jpg" alt="Sabrina Carpenter" />
+      <div class="hero-text">
+        <h1>Sabrina Carpenter</h1>
+        <p>Singer • Actress • Songwriter</p>
+      </div>
+    </section>
+
+    <section id="home">
+      <p>
+        Сабрина Карпентър е американска певица, актриса и автор на песни, родена
+        на 11 май 1999 г. Тя добива популярност с ролите си в продукции на
+        Disney Channel и по-късно се утвърждава като успешен музикален
+        изпълнител.
+      </p>
+
+      <p>
+        Нейната музика съчетава модерен поп звук, емоционални текстове и
+        изразителен артистичен стил, който ѝ носи милиони фенове по целия свят.
+      </p>
+    </section>
+
+    <footer>
+      <p>Изработил: Твоето име, клас, номер в клас</p>
+    </footer>
+  </body>
+</html>

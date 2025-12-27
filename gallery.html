@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Галерия | Sabrina Carpenter</title>
+
+    <style>
+      :root {
+        --pink: #ff6fae;
+        --dark: #111;
+        --light: #fafafa;
+        --gray: #666;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        background-color: var(--light);
+        color: var(--dark);
+      }
+
+      /* HEADER */
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 24px 50px;
+      }
+
+      .logo {
+        font-size: 22px;
+        letter-spacing: 2px;
+        font-weight: 600;
+        text-transform: uppercase;
+      }
+
+      .menu {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+        margin: 0;
+        padding: 0;
+      }
+
+      .menu a {
+        text-decoration: none;
+        color: var(--dark);
+        font-size: 14px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        transition: color 0.3s;
+      }
+
+      .menu a:hover {
+        color: var(--pink);
+      }
+
+      /* GALLERY */
+      #gallery {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 70px 40px 40px;
+      }
+
+      #gallery h2 {
+        text-align: center;
+        font-size: 48px;
+        font-weight: 400;
+        margin-bottom: 80px;
+        letter-spacing: 2px;
+      }
+
+      .photo-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 50px;
+      }
+
+      figure {
+        margin: 0;
+        overflow: hidden;
+        transition: transform 0.4s ease;
+      }
+
+      figure:hover {
+        transform: translateY(-6px);
+      }
+
+      figure a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      figure img {
+        width: 100%;
+        height: 420px;
+        object-fit: cover;
+        border-radius: 20px;
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.12);
+        transition: transform 0.6s ease;
+      }
+
+      figure:hover img {
+        transform: scale(1.03);
+      }
+
+      figcaption {
+        margin-top: 16px;
+        font-size: 15px;
+        text-align: center;
+        color: var(--gray);
+        line-height: 1.4;
+      }
+
+      /* FOOTER */
+      footer {
+        margin-top: 100px;
+        padding: 30px;
+        text-align: center;
+        font-size: 14px;
+        color: var(--gray);
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 1000px) {
+        .photo-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 600px) {
+        header {
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        .photo-grid {
+          grid-template-columns: 1fr;
+        }
+
+        figure img {
+          height: 300px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">Sabrina Carpenter</div>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Начало</a></li>
+          <li><a href="biography.html">Биография</a></li>
+          <li><a href="gallery.html">Галерия</a></li>
+          <li><a href="multimedia.html">Мултимедия</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="gallery">
+      <h2>Gallery</h2>
+
+      <div class="photo-grid">
+        <figure>
+          <a
+            href="https://people.com/star-tracks-saturday-april-20-2024-new-celebrity-photos-updated-daily-8636450"
+            target="_blank"
+          >
+            <img
+              src="sabrina-carpenter-choachella-2024.jpg"
+              alt="Coachella 2024"
+            />
+            <figcaption>Coachella, 21 април 2024</figcaption>
+          </a>
+        </figure>
+
+        <figure>
+          <a
+            href="https://www.threads.com/@mtvuk/post/DFl7H8oI5Po"
+            target="_blank"
+          >
+            <img src="grammy2025performance.jpg" alt="Grammys 2025" />
+            <figcaption>
+              Изпълнение на „Espresso Please“ – Grammy Awards 2025
+            </figcaption>
+          </a>
+        </figure>
+
+        <figure>
+          <a
+            href="https://curiocity.com/things-to-do-toronto-week-nov-10-14/"
+            target="_blank"
+          >
+            <img src="berlin.webp" alt="Tour" />
+            <figcaption>„Short n' Sweet Tour“, O2 Arena – март 2025</figcaption>
+          </a>
+        </figure>
+
+        <figure>
+          <a
+            href="https://www.yahoo.com/entertainment/articles/sabrina-carpenter-pre-met-gala-114000059.html"
+            target="_blank"
+          >
+            <img src="premetgala.jpg" alt="Met Gala" />
+            <figcaption>Преди Met Gala – Versace, май 2025</figcaption>
+          </a>
+        </figure>
+
+        <figure>
+          <a href="https://www.instagram.com/p/DSbEo7AjFey/" target="_blank">
+            <img src="metgala-2025.jpg" alt="Met Gala 2025" />
+            <figcaption>Met Gala 2025</figcaption>
+          </a>
+        </figure>
+
+        <figure>
+          <a href="https://www.instagram.com/p/DSC37vLkU4H/" target="_blank">
+            <img src="crying.png" alt="Late Night Show" />
+            <figcaption>Late Night With Seth Meyers – декември 2025</figcaption>
+          </a>
+        </figure>
+      </div>
+    </section>
+
+    <footer>
+      <p>Изработил: Твоето име, клас, номер в клас</p>
+    </footer>
+  </body>
+</html>
